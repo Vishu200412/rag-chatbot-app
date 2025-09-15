@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.pyd
+
+# Installer logs
+*.egg-info/
+*.egg
+
+# OS and editor files
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# Streamlit secrets file
+.streamlit/secrets.toml
+
+# FastAPI temporary files
+tmp/
+temp*/
+
+# Chroma DB vector store
+chroma_db/
+.chroma/
+
+# Log files
+*.log
