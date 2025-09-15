@@ -34,7 +34,7 @@ This project is organized into two main folders for clarity and easier deploymen
 │   ├── chroma_utils.py
 │   └── .env
 ├── app/
-│   ├── main.py           # Streamlit frontend
+│   ├── streamlit_app.py           # Streamlit frontend
 │   └── ...
 ├── requirements.txt
 └── .gitignore
@@ -87,7 +87,7 @@ To run the full application, you need to start both the backend and frontend in 
 2. **Start the Frontend (in Terminal 2):** Navigate to the `app` folder and run the Streamlit app.
    ```bash
    cd app
-   streamlit run main.py
+   streamlit run streamlit_app.py
    ```
    
    Your web browser will open a new tab with the Streamlit chatbot interface.
